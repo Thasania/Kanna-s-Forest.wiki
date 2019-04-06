@@ -1,4 +1,4 @@
-# Guide Contents# 
+# Guide Contents
 
 > The guide contains:
 
